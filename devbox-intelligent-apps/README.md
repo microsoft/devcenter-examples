@@ -28,7 +28,9 @@ To create a Dev Box, navigate to the [Microsoft Developer Portal](https://devpor
   - Provide a repository that contains your customization file ([Read here](https://techcommunity.microsoft.com/t5/microsoft-developer-community/accelerate-developer-onboarding-with-the-configuration-as-code/ba-p/4062416) to learn more)
   - Upload a customization file (this tutorial follows this process)
 
-- Click `Add customizations from file` and choose yaml file [devbox.yaml](/devbox.yaml) from this repo
+- Click `Add customizations from file` and select [user.yaml](user.yaml) from the `devbox-intelligent-apps` folder in your local clone.
+
+  The user customization reads a WinGet configuration from `C:\src\devcenter-examples` on the dev box. Choose a pool that uses the [team image definition](team.yaml) or otherwise provides the repository at that path. The team definition includes the task that clones the repository.
 - The Dev Portal will validate your customization task and when that is complete, you can create the Dev Box
 
 ![Screenshot of Add a dev box pane with customization validation circled in red](/devbox-intelligent-apps/media/valid-customizations.png)
